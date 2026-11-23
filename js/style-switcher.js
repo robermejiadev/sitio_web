@@ -82,5 +82,5 @@ function updateLogo() {
   const isDark = document.body.classList.contains('dark');
   // Tema dark  → logo blanco (logo-light.png)
   // Tema light → logo color  (logo-dark.png)
-  logoImg.src = isDark ? 'img/logos/logo-light.png' : 'img/logos/logo-dark.png';
+  logoImg.src = isDark ? 'img/logos/logo-dark.png' : 'img/logos/logo-light.png';
 }
